@@ -6,6 +6,17 @@
 
 > ⚠️ 评教结果通常**提交后不可撤回**。请务必先核对再提交。
 
+## 一键安装
+
+| 用途 | 链接 |
+| --- | --- |
+| 油猴安装（推荐） | https://raw.githubusercontent.com/WW45-DOTCOM/jxufe-pingjiao-helper/main/jxufe-pingjiao.user.js |
+| 国内镜像（raw 打不开时用） | https://cdn.jsdelivr.net/gh/WW45-DOTCOM/jxufe-pingjiao-helper@main/jxufe-pingjiao.user.js |
+| 控制台版源码 | https://raw.githubusercontent.com/WW45-DOTCOM/jxufe-pingjiao-helper/main/jxufe-pingjiao-console.js |
+
+油猴安装链接直接用**浏览器打开**（不是下载后再打开），Tampermonkey 会自动弹出安装确认页 → 点「安装」。
+
+
 ---
 
 ## 功能
@@ -39,9 +50,9 @@
 
 1. Chrome / Edge 安装 [Tampermonkey](https://www.tampermonkey.net/) 扩展
 2. 安装脚本，任选一种：
-   - 打开本仓库的 `jxufe-pingjiao.user.js` 原始链接（`raw` 地址），油猴会自动弹出安装页
+   - **浏览器直接打开本仓库的原始链接**，油猴会弹出安装页：
      ```
-     https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/jxufe-pingjiao.user.js
+     https://raw.githubusercontent.com/WW45-DOTCOM/jxufe-pingjiao-helper/main/jxufe-pingjiao.user.js
      ```
    - 或把 `.user.js` 文件**拖进浏览器窗口**，点「安装」
    - 或油猴面板 →「添加新脚本」→ 删掉模板 → 粘贴文件全部内容 → `Ctrl+S`
